@@ -1,0 +1,26 @@
+{
+  "astrtown_gateway_url": {
+    "description": "AstrTown Gateway HTTP Base URL",
+    "type": "string",
+    "default": "http://localhost:40010",
+    "hint": "Gateway 的基础地址，用于 HTTP token 校验与 command 转发"
+  },
+  "astrtown_token": {
+    "description": "NPC Secret Token",
+    "type": "string",
+    "default": "",
+    "hint": "在 AstrTown 侧为 NPC 绑定的 secretToken（用于鉴权并绑定 agentId/playerId/worldId）"
+  },
+  "astrtown_ws_reconnect_min_delay": {
+    "description": "Reconnect min delay (sec)",
+    "type": "int",
+    "default": 1,
+    "hint": "WebSocket 断线后的最小重连延迟（秒）"
+  },
+  "astrtown_ws_reconnect_max_delay": {
+    "description": "Reconnect max delay (sec)",
+    "type": "int",
+    "default": 30,
+    "hint": "WebSocket 断线后的最大重连延迟（秒）"
+  }
+}
